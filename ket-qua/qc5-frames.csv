@@ -1,0 +1,11 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s01f35,QF-01,da_quet_khong_e5,,,,,R-T045-02,Da quet 7 hop (trong 30m: 5 hop) tren 62844 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,Chon quet: frame thua nhat L1 (7 hop)
+L1,s01f56,QF-02,da_quet_khong_e5,,,,,R-T045-02,Da quet 14 hop (trong 30m: 11 hop) tren 61691 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,Chon quet: frame bay L1 (co lich su E1 nang va E4)
+L2,s02f50,QF-03,da_quet_khong_e5,,,,,R-T045-02,Da quet 5 hop (trong 30m: 3 hop) tren 66740 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,Chon quet: frame thua nhat L2 (5 hop)
+L2,s02f10,QF-04,da_quet_khong_e5,,,,,R-T045-02,Da quet 19 hop (trong 30m: 14 hop) tren 58806 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,Chon quet: frame bay L2 (co lich su 2 E5 nang vong 1)
+L3,s03f32,QF-05,da_quet_khong_e5,,,,,R-T045-02,Da quet 5 hop (trong 30m: 3 hop) tren 62367 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,Chon quet: frame thua nhat L3 (5 hop)
+L3,s03f06,QF-06,da_quet_khong_e5,,,,,R-T045-02,Da quet 15 hop (trong 30m: 12 hop) tren 64194 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,Chon quet: frame bay L3 (co lich su E5 va E6 vong 1)
+L4,s04f55,QF-07,da_quet_khong_e5,,,,,R-T045-02,Da quet 8 hop (trong 30m: 4 hop) tren 58721 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,Chon quet: frame thua nhat L4 (8 hop)
+L4,s04f18,QF-08,da_quet_khong_e5,,,,,R-T045-02,Da quet 22 hop (trong 30m: 16 hop) tren 54819 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,"Chon quet: frame bay L4 (nhieu hop nhat L4: 22 hop, co E3 vong 1)"
+L5,s05f10,QF-09,da_quet_khong_e5,,,,,R-T045-02,Da quet 22 hop (trong 30m: 8 hop) tren 47744 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,Chon quet: frame it hop nhat L5 (22 hop)
+L5,s05f37,QF-10,da_quet_khong_e5,,,,,R-T045-02,Da quet 41 hop (trong 30m: 24 hop) tren 65116 diem LiDAR <=50m; chua phat hien E5 xac minh moi,L5,,"Chon quet: frame bay L5 (day nhat lo: 41 hop, co lich su E8)"
