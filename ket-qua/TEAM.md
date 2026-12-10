@@ -26,7 +26,7 @@ Các vai dưới đây chưa có thông tin phân công được xác nhận. Đ
 
 | Trách nhiệm | Thành viên | Sản phẩm cần theo dõi |
 | --- | --- | --- |
-| Guideline và mã lỗi | **Chưa chốt** | Guideline v0/v1, Rule ID, CR và changelog |
+| Guideline và mã lỗi | L2 | Guideline v0/v1, Rule ID, CR và changelog |
 | Gom audit và snapshot | **Chưa chốt** | Audit r1/r2, snapshot từng lượt, lịch và dấu vết phiên |
 | Sprint script | **Chưa chốt** | checks.py, số đo, ví dụ kiểm lại và script_report.md |
 | Nghiệm thu QC5 | **Chưa chốt** | Mẫu cuboid, nhật ký quét frame và quyết định lô |
@@ -38,7 +38,7 @@ Mỗi người tự xác nhận một việc đã làm, chọn một điểm y�
 | Thành viên | Một việc đã làm (tự xác nhận) | Một thay đổi sẽ thử ở vòng 2 | Chỉ số và mục tiêu |
 | --- | --- | --- | --- |
 | L1 | Chưa điền | Chưa chốt | Chưa chốt |
-| L2 | Chưa điền | Chưa chốt | Chưa chốt |
+| L2 | Tác giả L2: sửa pre-label 103 → 61 hộp (giữ 50, sửa 6, xóa 47, thêm 5; chi phí sửa 22,1). K1 của L1: xóa 5 hộp ma E6. Viết guideline v0 và bản nháp guideline v1, cr_form. | Sau khi kiểm danh sách Objects, quét BEV toàn frame trong 30 m; cụm ≥ 50 điểm chưa có hộp phải gán hoặc ghi lý do; cụm dài > 5,3 m xét Truck/Bus. | Vật thiếu (E5) trên 6 frame L2 sau lượt T: vòng 1 = 2/6 = 0,3333/frame; mục tiêu vòng 2 = 0/frame. |
 | L3 | Chưa điền | Chưa chốt | Chưa chốt |
 | L4 | Chưa điền | Chưa chốt | Chưa chốt |
 | L5 | Chưa điền | Chưa chốt | Chưa chốt |
