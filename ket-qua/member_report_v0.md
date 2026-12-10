@@ -57,7 +57,7 @@ Mỗi thành viên cần tự xác nhận lựa chọn và chốt mục tiêu tr
 | Thành viên | Điểm cần cải thiện có bằng chứng | Một hành động đề xuất | Chỉ số vòng 1 | Mục tiêu vòng 2 đề xuất |
 |---|---|---|---|---|
 | L1 | 3 E3 nguồn T còn qua K2: #7549, #7550, #7489 | Trước Save, kiểm từng hộp theo khoảng kích thước của đúng lớp và đối chiếu camera khi lớp/kích thước mâu thuẫn | 3/73×10 = 0.4110 E3/10 hộp T | 0 E3/10 hộp T |
-| L2 | Phần L2 còn thiếu 2 vật ở s02f10 sau T; K1 thêm #2893 và K2 thêm #2894 | Quét toàn vùng chưa có hộp ở từng frame sau khi kiểm danh sách Objects | 2/6 = 0.3333 vật thiếu/frame | 0 vật thiếu/frame trên cùng 6 frame |
+| L2 | Bản T của L2 còn thiếu 2 vật trong 30m E5, cùng frame s02f10: Cyclist (135 điểm LiDAR, 20,7 m) do K1 thêm #2893 và Bus 12,7 m (3 353 điểm, 18,6 m) do K2 thêm #2894. Cả hai nguồn PL: PointPillars không ra hộp, tác giả không quét phần ngoài danh sách Objects. | Sau khi kiểm danh sách Objects, quét BEV toàn frame trong 30 m; mọi cụm ≥ 50 điểm chưa có hộp phải gán hoặc ghi lý do; cụm dài > 5,3 m xét Truck/Bus (pre-label không xuất Truck/Bus). Ghi số frame đã quét trước Save. | 2/6 = 0.3333 vật thiếu/frame | 0 vật thiếu/frame trên cùng 6 frame |
 | L3 | 4 E6 nguồn PL còn trong bản T L3; K1 xóa 2 và K2 xóa 2 | Xác minh vật thật trên camera/LiDAR cho từng hộp trước Save, không chỉ dựa số điểm | 4/69×10 = 0.5797 E6/10 hộp T | 0 E6/10 hộp T |
 | L4 | 2 E3 nguồn T ở Cyclist #1092/#1094 vẫn còn sau K2 | Căn đủ kích thước Cyclist và chạy R_SIZE trước Save | 2/81×10 = 0.2469 E3/10 hộp T | 0 E3/10 hộp T |
 | L5 | 14 thuộc tính occluded từ PL vẫn bằng 0 ở bản T, K1 đã sửa | Kiểm camera và ngưỡng che khuất 15–20% trước khi chốt occluded cho mỗi hộp | 14/182×10 = 0.7692 E8/10 hộp T | 0 E8/10 hộp T |
