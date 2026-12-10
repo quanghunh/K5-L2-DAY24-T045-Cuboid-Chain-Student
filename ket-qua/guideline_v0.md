@@ -1,6 +1,6 @@
 # Guideline v0 · Nhóm T045 · Day 24 Dây chuyền cuboid
 
-Phiên bản: v0 · Ngày: 2026-12-10 · Người giữ: Guideline owner (ghi bí danh) · Thay đổi chỉ qua form đề xuất (`cr_form.csv`) đã duyệt.
+Phiên bản: v0 · Ngày: 2026-12-10 · Người giữ: L2 (Guideline owner) · Thay đổi chỉ qua form đề xuất (`cr_form.csv`) đã duyệt.
 
 **Phạm vi.** Dữ liệu VF, chỉ gán cuboid **Shape** theo từng frame (không track, không nội suy). Gán mọi vật trong bán kính ngang **50 m** tính theo tâm hộp. Trục: x sang trái, y ra sau, z lên. Đơn vị mét, yaw radian tính từ +x ngược chiều kim đồng hồ.
 
